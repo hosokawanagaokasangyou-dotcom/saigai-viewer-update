@@ -1,9 +1,9 @@
 {
-    "version":  "1.07",
-    "built_at":  "2026-12-02 10:44:25",
-    "released_at":  "2026-12-02T10:46:48+09:00",
+    "version":  "1.08",
+    "built_at":  "2026-12-02 11:25:22",
+    "released_at":  "2026-12-02T11:27:24+09:00",
     "patch_url":  "https://raw.githubusercontent.com/hosokawanagaokasangyou-dotcom/saigai-viewer-update/main/updates/update_patch.zip",
-    "notes":  "・OneNote再取込時に重複データ件数で取り込めなくなる不具合を修正\n・OneNote更新の起動時自動検知と、新規追加ページの自動要約機能を追加",
-    "sha256":  "759a14fb752331db21c4ff79bc0fa279a99b847660e5bce5dc467f7583ae347e",
-    "size":  1295808
+    "notes":  "・OneNote取込直後に画面表示と自動要約が添付/ミラー同期待ちで止まらないよう非同期・高速化\n・ローカル控え更新をSKIP_SUBTREE＋差分コピーで高速化\n・取込済み未要約ページも起動時に自動検知して自動要約を開始",
+    "sha256":  "18627a692b3d30eb9dbab937110e92d1d548fe45a57b439d1a47c6d90565b048",
+    "size":  1298051
 }

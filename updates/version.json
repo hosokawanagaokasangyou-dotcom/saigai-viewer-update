@@ -1,9 +1,9 @@
 {
-    "version":  "1.09",
-    "built_at":  "2026-12-02 11:57:10",
-    "released_at":  "2026-12-02T11:59:47+09:00",
+    "version":  "1.10",
+    "built_at":  "2026-12-03 08:13:25",
+    "released_at":  "2026-12-03T08:15:42+09:00",
     "patch_url":  "https://raw.githubusercontent.com/hosokawanagaokasangyou-dotcom/saigai-viewer-update/main/updates/update_patch.zip",
-    "notes":  "・直近14日以内の新しい案件に「NEW」バッジを表示（要約一覧・要約詳細・ページ一覧・統計ダッシュボード）\n・検索欄で「new」と入力して新着案件のみ絞り込み可能に対応",
-    "sha256":  "67b1253c37f070c214cc27d86d8d0f330df9e6dc8f6c53c48147a121dec22c1f",
-    "size":  1301277
+    "notes":  "・AI API のデフォルトモデルを Gemini 4 Hydrogen（gemini-4-hydrogen）へ変更\n・設定画面に「API有効化テスト」機能を追加し、実接続・応答時間・有効/無効ステータスを表示\n・モデルまたは API キーの変更時に自動で API 有効化テストを実行（ON/OFF切替対応）",
+    "sha256":  "12c4876eb7cf18d56ae2ff143ab56a8ba80aab74213e4ef55a7d99c3c424af90",
+    "size":  1310436
 }

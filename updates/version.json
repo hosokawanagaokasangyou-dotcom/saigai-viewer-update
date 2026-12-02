@@ -1,9 +1,9 @@
 {
-    "version":  "1.08",
-    "built_at":  "2026-12-02 11:25:22",
-    "released_at":  "2026-12-02T11:27:24+09:00",
+    "version":  "1.09",
+    "built_at":  "2026-12-02 11:57:10",
+    "released_at":  "2026-12-02T11:59:47+09:00",
     "patch_url":  "https://raw.githubusercontent.com/hosokawanagaokasangyou-dotcom/saigai-viewer-update/main/updates/update_patch.zip",
-    "notes":  "・OneNote取込直後に画面表示と自動要約が添付/ミラー同期待ちで止まらないよう非同期・高速化\n・ローカル控え更新をSKIP_SUBTREE＋差分コピーで高速化\n・取込済み未要約ページも起動時に自動検知して自動要約を開始",
-    "sha256":  "18627a692b3d30eb9dbab937110e92d1d548fe45a57b439d1a47c6d90565b048",
-    "size":  1298051
+    "notes":  "・直近14日以内の新しい案件に「NEW」バッジを表示（要約一覧・要約詳細・ページ一覧・統計ダッシュボード）\n・検索欄で「new」と入力して新着案件のみ絞り込み可能に対応",
+    "sha256":  "67b1253c37f070c214cc27d86d8d0f330df9e6dc8f6c53c48147a121dec22c1f",
+    "size":  1301277
 }

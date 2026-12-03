@@ -1,9 +1,9 @@
 {
-    "version":  "1.10",
-    "built_at":  "2026-12-03 08:13:25",
-    "released_at":  "2026-12-03T08:15:42+09:00",
+    "version":  "1.11",
+    "built_at":  "2026-12-03 08:59:03",
+    "released_at":  "2026-12-03T09:00:50+09:00",
     "patch_url":  "https://raw.githubusercontent.com/hosokawanagaokasangyou-dotcom/saigai-viewer-update/main/updates/update_patch.zip",
-    "notes":  "・AI API のデフォルトモデルを Gemini 4 Hydrogen（gemini-4-hydrogen）へ変更\n・設定画面に「API有効化テスト」機能を追加し、実接続・応答時間・有効/無効ステータスを表示\n・モデルまたは API キーの変更時に自動で API 有効化テストを実行（ON/OFF切替対応）",
-    "sha256":  "12c4876eb7cf18d56ae2ff143ab56a8ba80aab74213e4ef55a7d99c3c424af90",
-    "size":  1310436
+    "notes":  "・設定画面の AI 要約に API キー取得先サイト（Google AI Studio）およびモデル一覧・料金確認サイト（Gemini API 公式）を開くリンクを追加\n・モデル横の「無料枠向き」バッジが見切れないよう表示幅を改善",
+    "sha256":  "9b65b1734ee559e331c5a01c25d66f9c1d55e1594e099d437268915588904969",
+    "size":  1312201
 }

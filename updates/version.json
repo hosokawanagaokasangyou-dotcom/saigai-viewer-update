@@ -1,9 +1,9 @@
 {
-    "version":  "1.12",
-    "built_at":  "2026-12-03 09:28:21",
-    "released_at":  "2026-12-03T09:30:40+09:00",
+    "version":  "1.13",
+    "built_at":  "2026-12-03 10:20:43",
+    "released_at":  "2026-12-03T10:22:50+09:00",
     "patch_url":  "https://raw.githubusercontent.com/hosokawanagaokasangyou-dotcom/saigai-viewer-update/main/updates/update_patch.zip",
-    "notes":  "・無料枠上限（15 RPM・500回/日）に基づき、デフォルトAIモデルを Gemini 3.5 Flash-Lite へ最適化（フェイルオーバー順・一括要約ペース制御も実測上限に対応）\n・アプリ稼働中にバージョン確認・更新を実行できるバッジ形式の更新ボタンを画面左上へ追加（3分おき自動検知対応）",
-    "sha256":  "98545eef32f19fb867abbf72abceab19e7345e3fe5969ec15666665ba91d92ea",
-    "size":  1323642
+    "notes":  "・タブ切替（統計・ページ・添付・要約一覧・設定・Android配布）を非同期化し、読み込み中にスピナー・プログレスバー・件数・進捗率を表示するよう改善\n・読み込み中でも別タブへ素早く切り替え可能にし、一覧表示時の不要な添付ファイルコピーを抑止して応答性を向上",
+    "sha256":  "784f7782ace13aaa80890ca5c3183240a63181d8e87694943a15b030c41278ea",
+    "size":  1351603
 }
